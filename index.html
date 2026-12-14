@@ -141,7 +141,7 @@
         </div>
         <div class="card">
           <span class="label">Next</span>
-          <p>I'm looking for a data science or ML internship from early 2027, ideally one that can also host my master's thesis.</p>
+          <p>I'm looking for a data science or ML internship of three to six months from March 2027, ideally one that can also host my master's thesis.</p>
         </div>
       </div>
     </div>
@@ -186,11 +186,13 @@
 
       <article class="case">
         <div class="case-main">
-          <span class="label">Personal project · Dec 2026</span>
-          <h3>U17 World Cup 2026: who wins and who stands out</h3>
-          <p>The data covers 96 matches and about 2,800 shots, with more than 1,000 players. A Bayesian team-strength model is refitted after every round, and a simulation plays out the rest of the tournament 20,000 times to get title odds.</p>
-          <p>Players are rated within their role. Someone with few minutes gets pulled towards the role average, and the numbers are adjusted for opponent strength and possession, so every rating comes with an interval. I built my own xG model for the shots. Goalkeepers are judged on goals prevented, after the first version turned out to favour keepers of weak teams.</p>
-          <p>79% of the players were born in the first eligible year, the relative age effect. Everything is on a scouting site in Italian, English and Spanish, with player profiles and a watchlist, and a paper explains the method.</p>
+          <span class="label">Personal project · FIFA U-17 World Cup 2026</span>
+          <h3>U17 World Cup 2026: who really stood out?</h3>
+          <p>I built this as a scouting project. The question is which players stood out once you account for the minutes they played, their role and the opponents they faced, and how sure we can be after a few matches. The paper puts it as level or luck.</p>
+          <p>Players are rated within their role, from striker to goalkeeper. Someone with few minutes is pulled towards the role average, counts are adjusted for opponent strength and possession, and every rating comes with a 90% interval and the chance of being in the top 20% of the role. A second measure, the tournament rating, counts goals and assists in full and weights knockout matches a little more. I trained my own xG model on shot maps, and goalkeepers are judged on goals prevented, after the first version turned out to favour keepers of weak teams. Each player has five similar players, found by comparing role profiles. An under-the-radar index (nation, club, visibility) flags 27 hidden gems, 15 of them from African teams.</p>
+          <p>Two results from the paper. Ranking players by what they did and by how good they are gives a rank correlation of 0.86, but only 10 of the top 20 appear in both lists, and the gap is goals. And 79% of the players were born in 2009, the first eligible year, yet the younger ones perform almost as well once selected.</p>
+          <p>Behind the player ratings sit the teams. Strength is a hierarchical Bayesian model of attack and defence, anchored on senior FIFA ranking, U-17 history and club level, and refitted after every round. A simulation plays the tournament out 20,000 times, so the doubt about each team reaches the title odds. Italy won, 3-1 against Spain in the final, at 5.9% before kick-off and 41% before the final. Brazil, the strongest team on my ratings, went out against Italy on penalties.</p>
+          <p>Everything is on a scouting site in Italian, English and Spanish: rankings by role and by team, player pages, the hidden gems, a team of the tournament in six formations and one per continent, a map of playing styles and a watchlist that exports to CSV.</p>
           <div class="actions">
             <a class="btn btn-primary" href="https://lorenzotriolo.github.io/u17-world-cup-analytics/" rel="noopener">Open the scouting site</a>
             <a class="btn btn-secondary" href="https://github.com/lorenzotriolo/u17-world-cup-analytics/blob/main/U17_World_Cup_2026_paper.pdf" rel="noopener">Read the paper</a>
@@ -200,6 +202,7 @@
         <aside class="case-meta" aria-label="Project details">
           <dl>
             <div><dt>Stack</dt><dd>Python, DuckDB, PyMC, scikit-learn</dd></div>
+            <div><dt>Scale</dt><dd>104 matches, 1,008 players, 48 national teams</dd></div>
             <div><dt>Output</dt><dd>Paper and a scouting site in three languages</dd></div>
             <div><dt>Data from</dt><dd>FotMob, SofaScore, Transfermarkt, FIFA squad lists</dd></div>
           </dl>
@@ -263,7 +266,7 @@
         <article class="card project" data-cat="football stats ml">
           <span class="label">Personal</span>
           <h3><a href="https://lorenzotriolo.github.io/u17-world-cup-analytics/" rel="noopener">U17 World Cup 2026</a></h3>
-          <p>Bayesian team ratings, a tournament simulation and role-based player ratings, shown on a live scouting site in three languages. <a href="https://github.com/lorenzotriolo/u17-world-cup-analytics" rel="noopener">Source code</a></p>
+          <p>A scouting project on the youth World Cup: role-based player ratings with intervals, hidden gems, similar players, and a 20,000-run tournament simulation. Live scouting site in three languages. <a href="https://github.com/lorenzotriolo/u17-world-cup-analytics" rel="noopener">Source code</a></p>
           <div class="tags"><span class="tag mono">PyMC</span><span class="tag mono">DuckDB</span><span class="tag mono">xG</span></div>
         </article>
 
@@ -444,7 +447,7 @@
     <div class="container">
       <p class="eyebrow" style="color:inherit;opacity:.8">Contact</p>
       <h2 id="contact-title">Get in touch</h2>
-      <p>I'm looking for a data science or ML internship from early 2027, ideally one that can host my master's thesis. If you have a project or a thesis topic in mind, send me an email.</p>
+      <p>I'm looking for a data science or ML internship of three to six months from March 2027, ideally one that can host my master's thesis. If you have a project or a thesis topic in mind, send me an email.</p>
       <div class="actions">
         <a class="btn btn-primary" href="mailto:triololorenzo2@gmail.com">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
